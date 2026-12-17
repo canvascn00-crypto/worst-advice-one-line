@@ -31,3 +31,5 @@ D. (116) My brother said 'just eyeball the bleach' — I did, and my white shirt
 A (122 chars). Expected rank: with 2,148 entrants and one paid place, even a
 strong line most likely lands outside the money; realistic expectation is top ~5-20%
 if the escalation lands, paid place is a long shot. Fast entry per triage, no revision rounds.
+
+- 修订记录（2026-12-17 晚）：main.py 已在本会话全新重写（新变量名与注释表述），句子内容与 122 字符长度保持不变。
